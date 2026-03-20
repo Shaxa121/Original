@@ -1,3 +1,20 @@
+# Pro Master AI Telegram Bot
+
+## Description
+
+A professional Telegram bot with AI-powered image analysis, chat, Shazam music recognition, and MP3 download functionality.
+
+### Bot Features
+- **Image Analysis** — Upload any photo and get AI-powered analysis using Gemini Vision
+- **AI Chat** — Ask any question and get professional answers in Uzbek or any language
+- **Shazam** — Send voice/audio messages to identify songs and receive MP3 downloads
+- **Song Search** — Use `/song` command to search and download any song as MP3
+
+### Bot Commands
+- `/start` — Welcome message and bot introduction
+- `/help` — List of all commands
+- `/song [name]` — Search and download a song as MP3
+
 # Workspace
 
 ## Overview

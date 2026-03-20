@@ -9,20 +9,26 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@workspace/db": "workspace:*",
+    "@distube/ytdl-core": "^4.16.12",
     "@workspace/api-zod": "workspace:*",
-    "drizzle-orm": "catalog:",
-    "express": "^5",
+    "@workspace/db": "workspace:*",
+    "@workspace/integrations-gemini-ai": "workspace:*",
+    "axios": "^1.13.6",
     "cookie-parser": "^1.4.7",
     "cors": "^2",
+    "drizzle-orm": "catalog:",
+    "express": "^5",
+    "node-shazam": "^1.2.7",
     "pino": "^9",
-    "pino-http": "^10"
+    "pino-http": "^10",
+    "telegraf": "^4.16.3",
+    "youtube-search-api": "^2.0.1"
   },
   "devDependencies": {
-    "@types/node": "catalog:",
-    "@types/express": "^5.0.6",
-    "@types/cors": "^2.8.19",
     "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "catalog:",
     "esbuild": "^0.27.3",
     "pino-pretty": "^13",
     "tsx": "catalog:"
