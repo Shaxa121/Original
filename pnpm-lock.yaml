@@ -190,6 +190,9 @@ importers:
       express:
         specifier: ^5
         version: 5.2.1
+      instagram-url-direct:
+        specifier: ^2.0.7
+        version: 2.0.7
       node-shazam:
         specifier: ^1.2.7
         version: 1.2.7
@@ -2344,6 +2347,9 @@ packages:
     peerDependencies:
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc
+
+  instagram-url-direct@2.0.7:
+    resolution: {integrity: sha512-SU+wrwY+6w9v53V6kFyfpNB55I8cfEHH9Qv55jP891/TW9AgiYtCtvmyK0EBbwslbgUsG+iT2pnt6UcucZuITA==}
 
   internmap@2.0.3:
     resolution: {integrity: sha512-5Hh7Y1wQbvY5ooGgPbDaL5iYLAPzMTUrjMulskHLH6wnv/A+1q5rgEaiuqEjB+oxGXIVZs1FF+R/KPN3ZSQYYg==}
@@ -5286,6 +5292,13 @@ snapshots:
     dependencies:
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
+
+  instagram-url-direct@2.0.7:
+    dependencies:
+      axios: 1.13.6
+      qs: 6.15.0
+    transitivePeerDependencies:
+      - debug
 
   internmap@2.0.3: {}
 
